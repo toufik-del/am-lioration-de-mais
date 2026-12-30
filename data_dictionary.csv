@@ -1,0 +1,16 @@
+﻿variable,description,type,unit_or_values
+ear_id,Identifiant unique de l'épi,qualitative,E001-E100
+variety,Nom ou code de la variété,qualitative,À renseigner
+plant_id,Identifiant de la plante mère si connu,qualitative,À renseigner
+location,Site ou parcelle de culture,qualitative,À renseigner
+harvest_date,Date de récolte, date,AAAA-MM-JJ
+ear_length_cm,Longueur de l'épi,numérique,cm
+ear_diameter_cm,Diamètre de l'épi,numérique,cm
+kernel_rows,Nombre de rangées de grains,numérique,nombre
+kernels_per_row,Nombre de grains par rangée,numérique,nombre
+ear_weight_g,Poids total de l'épi,numérique,g
+cob_weight_g,Poids du rachis après égrenage,numérique,g
+kernel_weight_g,Poids des grains,numérique,g
+kernel_color,Couleur dominante des grains,qualitative,Jaune; blanc; rouge; violet; panaché; autre
+kernel_type,Type morphologique du grain,qualitative,Denté; corné; farineux; doux; pop-corn; autre
+notes,Observations complémentaires,texte,Libre
