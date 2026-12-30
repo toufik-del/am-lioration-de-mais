@@ -1,2 +1,2 @@
 # am-lioration-de-mais
-amékioration de mais
+Amélioration de maïs
